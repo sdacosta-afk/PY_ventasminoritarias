@@ -1,0 +1,82 @@
+<header>
+  <div class="logo-container">
+    <img src="logo[1].png" alt="Logo">
+    
+  </div>
+</header>
+
+<main>
+  <aside>
+    <h3>Menú</h3>
+    <ul>
+      <li 
+        [class.active]="opcionActiva() === 'Inicio'" 
+        (click)="cambiarContenido('Bienvenido al sistema POS', ' aquí podrá gestionar clientes, productos, inventario, ventas y mucho más para todas las sucursales.')">
+        
+        Inicio
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Cliente'" 
+        (click)="cambiarContenido('Cliente', 'Gestione la información de sus clientes, incluyendo datos personales y de contacto.')">
+        Cliente
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Producto'" 
+        (click)="cambiarContenido('Producto', 'Administre sus productos, precios, stock y características.')">
+        Producto
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Categoría'" 
+        (click)="cambiarContenido('Categoría', 'Clasifique productos dentro de categorías para mejor organización.')">
+        Categoría
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Impuesto'" 
+        (click)="cambiarContenido('Impuesto', 'Configure los impuestos aplicados a productos y servicios.')">
+        Impuesto
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Inventario'" 
+        (click)="cambiarContenido('Inventario', 'Controle el inventario disponible en tiempo real.')">
+        Inventario
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Sucursal'" 
+        (click)="cambiarContenido('Sucursal', 'Gestione la información de sus diferentes sucursales.')">
+        Sucursal
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Pedido'" 
+        (click)="cambiarContenido('Pedido', 'Cree y administre pedidos realizados por los clientes.')">
+        Pedido
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'DetallePedido'" 
+        (click)="cambiarContenido('DetallePedido', 'Detalle cada producto dentro de los pedidos.')">
+        DetallePedido
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Pago'" 
+        (click)="cambiarContenido('Pago', 'Registre y administre los pagos de los pedidos.')">
+        Pago
+      </li>
+      <li 
+        [class.active]="opcionActiva() === 'Descuento'" 
+        (click)="cambiarContenido('Descuento', 'Gestione descuentos aplicados a productos o pedidos.')">
+        Descuento
+      </li>
+    </ul>
+  </aside>
+
+  <section id="content">
+    <h2>{{ titulo() }}</h2>
+    <p>{{ descripcion() }}</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Tienda POS - Todos los derechos reservados</p>
+  
+</footer>
+
+
